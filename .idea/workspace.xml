@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="a77bd8a3-19e0-45e7-80cc-6b789b9bd8a0" name="Default Changelist" comment="修改">
+      <change afterPath="$PROJECT_DIR$/logs/catalog.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/catalog-web/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/catalog-web/src/main/resources/application.properties" afterDir="false" />
+    </list>
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DefaultGradleProjectSettings">
+    <option name="isMigrated" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="archetype" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHome" value="$USER_HOME$/Applications/apache-maven-3.6.0" />
+      </MavenGeneralSettings>
+    </option>
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="importAutomatically" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="skipTests" value="true" />
+  </component>
+  <component name="ProjectId" id="1T66k5eL1UQtrRDWIns6ms9Gdsl" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="ASKED_ADD_EXTERNAL_FILES" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/catalog-web/src/main/java/org/nioun/essentials/res" />
+    <property name="catalog.structure.last.edited" value="Project" />
+    <property name="catalog.structure.proportion" value="0.0" />
+    <property name="catalog.structure.side.proportion" value="0.2" />
+    <property name="restartRequiresConfirmation" value="false" />
+    <property name="settings.editor.selected.configurable" value="reference.catalogsettings.compiler.annotationProcessors" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/catalog-web/src/main/java/org/nioun/essentials/res" />
+      <recent name="$PROJECT_DIR$/catalog-common" />
+      <recent name="$PROJECT_DIR$/catalog-dao" />
+      <recent name="$PROJECT_DIR$/catalog-manager" />
+      <recent name="$PROJECT_DIR$/catalog-service" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="org.nioun.essentials.dal.config" />
+      <recent name="org.nioun.essentials.config" />
+      <recent name="org.nioun.essentials.common" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/catalog-web/src/main/resources" />
+      <recent name="$PROJECT_DIR$/catalog-dao/src/main/resources" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="RunManager" selected="Application.ProjectApplication">
+    <configuration default="true" type="ClojureREPL" factoryName="Local" activateToolWindowBeforeRun="false">
+      <setting name="replType" value="NREPL" />
+      <setting name="execution" value="LEININGEN" />
+      <module name="" />
+      <setting name="jvmArgs" value="" />
+      <setting name="parameters" value="" />
+      <setting name="workingDir" value="" />
+      <setting name="profiles" value="" />
+      <setting name="aliases" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="ClojureREPL" factoryName="Remote" activateToolWindowBeforeRun="false">
+      <setting name="host" value="" />
+      <setting name="port" value="0" />
+      <setting name="replType" value="0" />
+      <module name="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="CodeGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.nioun.essentials.dal.generate.CodeGenerator" />
+      <module name="catalog-dal" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.nioun.essentials.dal.generate.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CodeGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.nioun.essentials.dal.generate.CodeGenerator" />
+      <module name="catalog-dal" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.nioun.essentials.dal.generate.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Mest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.nioun.essentials.dal.Mest" />
+      <module name="catalog" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.nioun.essentials.dal.generate.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProjectApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.nioun.essentials.web.ProjectApplication" />
+      <module name="catalog-web" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.nioun.essentials.web.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ProjectApplication" />
+        <item itemvalue="Application.Mest" />
+        <item itemvalue="Application.CodeGenerator" />
+        <item itemvalue="Application.ProjectApplication" />
+        <item itemvalue="Application.Mest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a77bd8a3-19e0-45e7-80cc-6b789b9bd8a0" name="Default Changelist" comment="" />
+      <created>1572768337199</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1572768337199</updated>
+    </task>
+    <task id="LOCAL-00001" summary="init">
+      <created>1572774763885</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="catalog" value="LOCAL" />
+      <updated>1572774763885</updated>
+    </task>
+    <task id="LOCAL-00002" summary="数据库相关功能">
+      <created>1572785870174</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="catalog" value="LOCAL" />
+      <updated>1572785870174</updated>
+    </task>
+    <task id="LOCAL-00003" summary="数据库相关功能">
+      <created>1572785931065</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="catalog" value="LOCAL" />
+      <updated>1572785931065</updated>
+    </task>
+    <task id="LOCAL-00004" summary="调整代码结构并分模块">
+      <created>1572792237115</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="catalog" value="LOCAL" />
+      <updated>1572792237115</updated>
+    </task>
+    <task id="LOCAL-00005" summary="代码结构调整">
+      <created>1572797479263</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="catalog" value="LOCAL" />
+      <updated>1572797479263</updated>
+    </task>
+    <task id="LOCAL-00006" summary="添加线程池">
+      <created>1572799794774</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="catalog" value="LOCAL" />
+      <updated>1572799794774</updated>
+    </task>
+    <task id="LOCAL-00007" summary="修改client的版本">
+      <created>1572800060809</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="catalog" value="LOCAL" />
+      <updated>1572800060809</updated>
+    </task>
+    <task id="LOCAL-00008" summary="archetype-demo">
+      <created>1572801787758</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="catalog" value="LOCAL" />
+      <updated>1572801787758</updated>
+    </task>
+    <task id="LOCAL-00009" summary="添加swagger及日志配置">
+      <created>1573489872505</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="catalog" value="LOCAL" />
+      <updated>1573489872505</updated>
+    </task>
+    <task id="LOCAL-00010" summary="修改README.md">
+      <created>1573490575260</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="catalog" value="LOCAL" />
+      <updated>1573490575260</updated>
+    </task>
+    <task id="LOCAL-00011" summary="添加分层描述">
+      <created>1573491294205</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="catalog" value="LOCAL" />
+      <updated>1573491294205</updated>
+    </task>
+    <task id="LOCAL-00012" summary="添加分层描述">
+      <created>1573491383108</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="catalog" value="LOCAL" />
+      <updated>1573491383108</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="COLUMN_ORDER" />
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="init" />
+    <MESSAGE value="数据库相关功能" />
+    <MESSAGE value="调整代码结构并分模块" />
+    <MESSAGE value="代码结构调整" />
+    <MESSAGE value="添加线程池" />
+    <MESSAGE value="修改client的版本" />
+    <MESSAGE value="archetype-demo" />
+    <MESSAGE value="添加swagger及日志配置" />
+    <MESSAGE value="修改README.md" />
+    <MESSAGE value="添加分层描述" />
+    <option name="LAST_COMMIT_MESSAGE" value="添加分层描述" />
+    <option name="OPTIMIZE_IMPORTS_BEFORE_PROJECT_COMMIT" value="true" />
+    <option name="REFORMAT_BEFORE_PROJECT_COMMIT" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>jar://$MAVEN_REPOSITORY$/com/baomidou/mybatis-plus-generator/3.2.0/mybatis-plus-generator-3.2.0.jar!/com/baomidou/mybatisplus/generator/config/DataSourceConfig.class</url>
+          <line>146</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>jar://$MAVEN_REPOSITORY$/mysql/mysql-connector-java/5.1.47/mysql-connector-java-5.1.47-sources.jar!/com/mysql/jdbc/NonRegisteringDriver.java</url>
+          <line>308</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>jar:///Library/Java/JavaVirtualMachines/jdk1.8.0_202.jdk/Contents/Home/src.zip!/java/sql/DriverManager.java</url>
+          <line>651</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>jar://$MAVEN_REPOSITORY$/mysql/mysql-connector-java/5.1.47/mysql-connector-java-5.1.47-sources.jar!/com/mysql/jdbc/NonRegisteringDriver.java</url>
+          <line>662</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</catalog>

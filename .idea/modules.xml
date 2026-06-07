@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/catalog.iml" filepath="$PROJECT_DIR$/catalog.iml" />
+      <module fileurl="file://$PROJECT_DIR$/catalog-client/catalog-client.iml" filepath="$PROJECT_DIR$/catalog-client/catalog-client.iml" />
+      <module fileurl="file://$PROJECT_DIR$/catalog-common/catalog-common.iml" filepath="$PROJECT_DIR$/catalog-common/catalog-common.iml" />
+      <module fileurl="file://$PROJECT_DIR$/catalog-dal/catalog-dal.iml" filepath="$PROJECT_DIR$/catalog-dal/catalog-dal.iml" />
+      <module fileurl="file://$PROJECT_DIR$/catalog-manager/catalog-manager.iml" filepath="$PROJECT_DIR$/catalog-manager/catalog-manager.iml" />
+      <module fileurl="file://$PROJECT_DIR$/catalog-service/catalog-service.iml" filepath="$PROJECT_DIR$/catalog-service/catalog-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/catalog-web/catalog-web.iml" filepath="$PROJECT_DIR$/catalog-web/catalog-web.iml" />
+    </modules>
+  </component>
+</catalog>

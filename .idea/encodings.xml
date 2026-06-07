@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/catalog-client" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/catalog-common" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/catalog-dal" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/catalog-manager" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/catalog-service" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/catalog-web" charset="UTF-8" />
+  </component>
+</catalog>
